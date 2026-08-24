@@ -1,0 +1,1134 @@
+/* =========================================
+   CAMPUSFIX WEBSITE
+========================================= */
+
+
+/* =========================================
+   GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+
+    background-color: #f5f8fc;
+
+    color: #172b4d;
+}
+
+
+h1,
+h2,
+h3,
+.logo {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+
+    height: 70px;
+
+    background-color: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 8%;
+
+    box-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.08);
+
+}
+
+
+.logo {
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    color: #172b4d;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.nav-links a {
+
+    text-decoration: none;
+
+    color: #394b5f;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: 0.2s;
+
+}
+
+
+.nav-links a:hover {
+
+    color: #1769aa;
+
+}
+
+
+.nav-btn {
+
+    background-color: #1769aa;
+
+    color: white !important;
+
+    padding: 10px 18px;
+
+    border-radius: 6px;
+
+}
+
+
+.nav-btn:hover {
+
+    background-color: #12578e;
+
+}
+
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+
+    min-height: 520px;
+
+    padding: 70px 10%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #eaf4ff,
+            #f7fbff
+        );
+
+}
+
+
+.hero-text {
+
+    max-width: 560px;
+
+}
+
+
+.small-title {
+
+    color: #1769aa;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero h1 {
+
+    font-size: 48px;
+
+    line-height: 1.15;
+
+    color: #172b4d;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero h1 span {
+
+    color: #172b4d;
+
+}
+
+
+.hero p {
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    color: #5b6b7f;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.btn {
+
+    display: inline-block;
+
+    background-color: #1769aa;
+
+    color: white;
+
+    padding: 14px 25px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+
+}
+
+
+.btn:hover {
+
+    background-color: #12578e;
+
+    transform: translateY(-2px);
+
+}
+
+
+
+/* =========================================
+   CAMPUS IMAGE
+========================================= */
+
+.hero-image {
+
+    width: 330px;
+
+    height: 330px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 16px;
+
+    background-color: #172b4d;
+
+    border: 5px solid #ffffff;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18);
+
+}
+
+
+.hero-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+
+    background-color: #172b4d;
+
+    transition: 0.4s;
+
+}
+
+
+.hero-image:hover img {
+
+    transform: scale(1.03);
+
+}
+
+
+
+/* Image Label */
+
+.image-label {
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    right: 0;
+
+    padding: 28px 20px 16px;
+
+    color: white;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(0, 0, 0, 0.85)
+        );
+
+}
+
+
+.image-label strong {
+
+    font-size: 17px;
+
+}
+
+
+.image-label span {
+
+    font-size: 12px;
+
+    margin-top: 4px;
+
+    opacity: 0.9;
+
+}
+
+
+
+/* =========================================
+   CATEGORIES
+========================================= */
+
+.categories {
+
+    padding: 80px 8%;
+
+    text-align: center;
+
+    background-color: #ffffff;
+
+}
+
+
+.section-small-title {
+
+    color: #1769aa;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.categories h2,
+.how-section h2 {
+
+    font-size: 32px;
+
+    color: #172b4d;
+
+    margin-bottom: 12px;
+
+}
+
+
+.section-description {
+
+    color: #667085;
+
+    max-width: 600px;
+
+    margin: 0 auto 45px;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+}
+
+
+
+/* Category Grid */
+
+.category-container {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+
+    max-width: 950px;
+
+    margin: auto;
+
+}
+
+
+
+/* Category Cards */
+
+.category-card {
+
+    background-color: #fafbfc;
+
+    border: 1px solid #e1e6eb;
+
+    padding: 28px 22px;
+
+    border-radius: 12px;
+
+    text-align: left;
+
+    transition: 0.3s;
+
+}
+
+
+.category-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #1769aa;
+
+    background-color: white;
+
+    box-shadow:
+        0 10px 25px
+        rgba(0, 0, 0, 0.09);
+
+}
+
+
+
+/* Category Icons */
+
+.category-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    background-color: #eef1f4;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 27px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.category-card h3 {
+
+    color: #172b4d;
+
+    font-size: 17px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.category-card p {
+
+    color: #667085;
+
+    line-height: 1.6;
+
+    font-size: 13px;
+
+}
+
+
+.category-btn {
+
+    margin-top: 38px;
+
+}
+
+
+
+/* =========================================
+   HOW IT WORKS
+========================================= */
+
+.how-section {
+
+    padding: 80px 8%;
+
+    text-align: center;
+
+    background-color: #f5f8fc;
+
+}
+
+
+.steps-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    max-width: 950px;
+
+    margin: 45px auto 0;
+
+}
+
+
+.step-card {
+
+    background-color: white;
+
+    width: 30%;
+
+    padding: 32px;
+
+    border-radius: 12px;
+
+    text-align: left;
+
+    border: 1px solid #e1e6eb;
+
+    box-shadow:
+        0 5px 18px
+        rgba(0, 0, 0, 0.05);
+
+}
+
+
+.step-number {
+
+    color: #1769aa;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+}
+
+
+.step-card h3 {
+
+    color: #172b4d;
+
+    margin-bottom: 12px;
+
+}
+
+
+.step-card p {
+
+    color: #667085;
+
+    line-height: 1.6;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =========================================
+   WHY CAMPUSFIX
+========================================= */
+
+.why-section {
+
+    padding: 80px 10%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 70px;
+
+    background-color: #ffffff;
+
+}
+
+
+.why-text {
+
+    max-width: 480px;
+
+}
+
+
+.why-section h2 {
+
+    font-size: 32px;
+
+    line-height: 1.35;
+
+    color: #172b4d;
+
+    margin-bottom: 20px;
+
+}
+
+
+.why-text > p:last-child {
+
+    color: #667085;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+}
+
+
+.why-points {
+
+    width: 450px;
+
+}
+
+
+.why-points div {
+
+    margin-bottom: 22px;
+
+    padding-left: 15px;
+
+    border-left: 3px solid #172b4d;
+
+}
+
+
+.why-points strong {
+
+    color: #172b4d;
+
+    font-size: 15px;
+
+}
+
+
+.why-points p {
+
+    color: #667085;
+
+    margin-top: 6px;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+}
+
+
+
+/* =========================================
+   FINAL SECTION
+========================================= */
+
+.final-section {
+
+    text-align: center;
+
+    padding: 75px 20px;
+
+    background-color: #eaf4ff;
+
+}
+
+
+.final-section h2 {
+
+    font-size: 32px;
+
+    color: #172b4d;
+
+    margin-bottom: 12px;
+
+}
+
+
+.final-section p {
+
+    color: #667085;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+/* =========================================
+   FORMS
+========================================= */
+
+.form-page {
+
+    min-height:
+        calc(100vh - 70px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 50px 20px;
+
+    background-color: #f5f8fc;
+
+}
+
+
+.form-box,
+.complaint-box {
+
+    background-color: white;
+
+    width: 430px;
+
+    padding: 35px;
+
+    border-radius: 12px;
+
+    border: 1px solid #e1e6eb;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.07);
+
+}
+
+
+.complaint-box {
+
+    width: 550px;
+
+}
+
+
+.form-box h1,
+.complaint-box h1 {
+
+    text-align: center;
+
+    color: #172b4d;
+
+    margin-bottom: 10px;
+
+}
+
+
+.form-box > p,
+.complaint-box > p {
+
+    text-align: center;
+
+    color: #667085;
+
+    margin-bottom: 25px;
+
+}
+
+
+form label {
+
+    display: block;
+
+    margin: 15px 0 7px;
+
+    font-weight: 600;
+
+    font-size: 14px;
+
+}
+
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #d0d5dd;
+
+    border-radius: 6px;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+    background-color: #ffffff;
+
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+
+    border-color: #1769aa;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(23, 105, 170, 0.08);
+
+}
+
+
+textarea {
+
+    height: 110px;
+
+    resize: none;
+
+}
+
+
+button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 25px;
+
+    background-color: #1769aa;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+button:hover {
+
+    background-color: #12578e;
+
+}
+
+
+.form-link {
+
+    margin-top: 20px;
+
+}
+
+
+.form-link a {
+
+    color: #1769aa;
+
+    text-decoration: none;
+
+}
+
+
+
+/* =========================================
+   ABOUT PAGE
+========================================= */
+
+.about-section {
+
+    padding: 70px 12%;
+
+    text-align: center;
+
+    background-color: white;
+
+}
+
+
+.about-section h1 {
+
+    color: #172b4d;
+
+    margin-bottom: 15px;
+
+}
+
+
+.about-section > p {
+
+    max-width: 800px;
+
+    margin: 15px auto;
+
+    line-height: 1.7;
+
+    color: #667085;
+
+}
+
+
+.about-cards {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-top: 40px;
+
+}
+
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-section {
+
+    padding: 65px 10%;
+
+    text-align: center;
+
+    background-color: #f5f8fc;
+
+}
+
+
+.contact-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 30px;
+
+}
+
+
+.contact-container div {
+
+    background-color: white;
+
+    width: 250px;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    border: 1px solid #e1e6eb;
+
+}
+
+
+.contact-container h3 {
+
+    color: #172b4d;
+
+    margin-bottom: 10px;
+
+}
+
+
+.contact-container p {
+
+    color: #667085;
+
+}
+
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    background-color: #172b4d;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 22px;
+
+    font-size: 13px;
+
+}
+
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+
+    nav {
+
+        padding: 0 4%;
+
+    }
+
+
+    .nav-links {
+
+        gap: 10px;
+
+    }
+
+
+    .hero {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 40px;
+
+        padding: 60px 5%;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 40px;
+
+    }
+
+
+    .hero-image {
+
+        width: 90%;
+
+        max-width: 480px;
+
+    }
+
+
+    .category-container {
+
+        grid-template-columns: 1fr;
+
+        max-width: 400px;
+
+    }
+
+
+    .steps-container {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+
+    .step-card {
+
+        width: 90%;
+
+    }
+
+
+    .why-section {
+
+        flex-direction: column;
+
+    }
+
+
+    .why-points {
+
+        width: 100%;
+
+    }
+
+
+    .about-cards,
+    .contact-container {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+}
